@@ -1,0 +1,5 @@
+concept_id,concept_name,domain_id,concept_class_id,vocabulary_id,found_from,ingredient_concept_id
+1970413,buprenorphine / naloxone Oral Tablet,drug,clinical drug form,rxnorm extension,From initial search,1114220
+37498350,buprenorphine / naloxone Sublingual Film,drug,clinical drug form,rxnorm,From initial search,1114220
+40015149,buprenorphine / naloxone Sublingual Tablet,drug,clinical drug form,rxnorm,From initial search,1114220
+45776270,buprenorphine / naloxone Buccal Film,drug,clinical drug form,rxnorm,From initial search,1114220

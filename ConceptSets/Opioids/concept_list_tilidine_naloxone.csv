@@ -1,0 +1,7 @@
+concept_id,concept_name,domain_id,concept_class_id,vocabulary_id,found_from,ingredient_concept_id
+36264356,Naloxone / Tilidine Extended Release Oral Capsule,drug,clinical drug form,rxnorm extension,From initial search,1114220
+36272016,Naloxone / Tilidine Topical Solution,drug,clinical drug form,rxnorm extension,From initial search,1114220
+40063476,naloxone / tilidine Extended Release Oral Tablet,drug,clinical drug form,rxnorm,From initial search,1114220
+40063477,naloxone / tilidine Oral Capsule,drug,clinical drug form,rxnorm,From initial search,1114220
+41298261,Naloxone / Tilidine Oral Tablet,drug,clinical drug form,rxnorm extension,From initial search,1114220
+43799912,Naloxone / Tilidine Oral Solution,drug,clinical drug form,rxnorm extension,From initial search,1114220
